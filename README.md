@@ -7,3 +7,4 @@ Loops,
 Conditionals,
 CLI interaction
 Here is the screenshot of the output of the project :
+Screenshot 2026-12-13 210442.png
